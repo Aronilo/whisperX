@@ -1,0 +1,6 @@
+gradio>=5.20.0
+PyYAML>=6.0.2
+python-docx>=1.1.2
+whisperx>=3.4.2
+pyannote.audio>=3.3.2
+numpy>=1.26.0

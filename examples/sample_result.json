@@ -1,0 +1,80 @@
+{
+  "source_file": "team_sync.mp4",
+  "audio_source": "G:/whisperx/temp/session_ab12cd34/normalized.wav",
+  "created_at": "2026-04-03T15:20:11.000000+00:00",
+  "language": "ru",
+  "duration_seconds": 136.42,
+  "settings": {
+    "whisper_model": "large-v3",
+    "device": "cuda",
+    "language": "ru",
+    "diarization_enabled": true,
+    "min_speakers": 2,
+    "max_speakers": 4,
+    "align_words": true,
+    "output_dir": "G:/whisperx/output",
+    "batch_size": 16,
+    "compute_type": null
+  },
+  "full_text": "Коллеги, начинаем встречу. Сегодня обсудим релиз и распределение задач.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.86,
+      "text": "Коллеги, начинаем встречу.",
+      "speaker_id": "SPEAKER_00",
+      "speaker": "Иван",
+      "words": [
+        {
+          "word": "Коллеги,",
+          "start": 0.04,
+          "end": 0.66,
+          "speaker_id": "SPEAKER_00",
+          "speaker": "Иван",
+          "score": 0.91
+        },
+        {
+          "word": "начинаем",
+          "start": 0.81,
+          "end": 1.43,
+          "speaker_id": "SPEAKER_00",
+          "speaker": "Иван",
+          "score": 0.89
+        }
+      ]
+    },
+    {
+      "start": 4.87,
+      "end": 10.12,
+      "text": "Сегодня обсудим релиз и распределение задач.",
+      "speaker_id": "SPEAKER_01",
+      "speaker": "Мария",
+      "words": [
+        {
+          "word": "Сегодня",
+          "start": 4.9,
+          "end": 5.42,
+          "speaker_id": "SPEAKER_01",
+          "speaker": "Мария",
+          "score": 0.92
+        }
+      ]
+    }
+  ],
+  "speaker_names": {
+    "SPEAKER_00": "Иван",
+    "SPEAKER_01": "Мария"
+  },
+  "output_files": {
+    "txt": "G:/whisperx/output/team_sync/team_sync.txt",
+    "json": "G:/whisperx/output/team_sync/team_sync.json",
+    "srt": "G:/whisperx/output/team_sync/team_sync.srt",
+    "docx": "G:/whisperx/output/team_sync/team_sync.docx"
+  },
+  "warnings": [],
+  "logs": [
+    "Loaded file: G:/meetings/team_sync.mp4",
+    "Prepared WAV: G:/whisperx/temp/session_ab12cd34/normalized.wav",
+    "Diarization spans: 24"
+  ]
+}

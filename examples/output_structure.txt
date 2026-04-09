@@ -1,0 +1,11 @@
+output/
+  team_sync/
+    team_sync.txt
+    team_sync.json
+    team_sync.srt
+    team_sync.docx
+  interview_2026_04_03/
+    interview_2026_04_03.txt
+    interview_2026_04_03.json
+    interview_2026_04_03.srt
+    interview_2026_04_03.docx

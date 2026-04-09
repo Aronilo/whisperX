@@ -1,0 +1,17 @@
+server_name: 127.0.0.1
+server_port: 7860
+auto_open_browser: true
+
+temp_dir: temp
+output_dir: output
+model_cache_dir: models
+log_dir: logs
+
+pyannote_model_id: pyannote/speaker-diarization-community-1
+pyannote_local_path: ""
+
+# Optional. Needed to download the diarization model the first time.
+# After the model is cached locally, inference stays local.
+hf_token: ""
+
+disable_pyannote_telemetry: true
